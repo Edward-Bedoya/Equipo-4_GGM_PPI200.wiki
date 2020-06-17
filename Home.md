@@ -7,6 +7,7 @@
 * ## David Cordoba Arboleda 
 * ## Danny Alejandro Marin 
 
+# Diagrama de espina de pescado
 ![](http://i.picasion.com/pic90/1afc49490de5522bb65036a0ffd63680.gif)
 
 # Descripcion del problema 
