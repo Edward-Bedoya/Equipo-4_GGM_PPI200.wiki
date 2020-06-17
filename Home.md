@@ -1,4 +1,4 @@
-# Welcome to the Equipo-4_GGM_PPI200 wiki!
+# AlegresPatitas to the Equipo-4_GGM_PPI200 wiki!
 
 * ## Edward Andres Bedoya Bedoya
 * ## Marlon Giron Mosquera 
