@@ -21,6 +21,8 @@ En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares 
 * Valentina Correa Higuita 
 * Marleny Mosquera Leudo
 
+# Visión del producto 
+e desarrollara un sitio web y aplicación donde los dueños de las mascotas pueden ingresar a nuestro sitio para informarse sobre el tipo de alimento que debe consumir, se puede orientar la clasificación de razas, de alimentos (duros, blandos) y por edades.
 
 
 
