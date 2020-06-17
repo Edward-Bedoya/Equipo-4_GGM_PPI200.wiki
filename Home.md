@@ -6,8 +6,8 @@
 * ## Danny Alejandro Marin 
 
 # AlegresPatitas
-![](file:///C:/Users/Usuario/Downloads/AlegresPatitas%20ligo.pdf)
 
+![Imagen del logo](file:///C:/Users/Usuario/Downloads/AlegresPatitas%20ligo.pdf)
 
 
 
