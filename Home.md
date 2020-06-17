@@ -14,6 +14,12 @@
 
 En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares sea fincas, granjas, departamentos o casas, no tienen una información adecuada sobre la alimentación de estos.
 
+# Identificación de los interesados
+
+* Luz Berenice Bedoya Suarez 
+* Gladys Albornoz
+
+
 
 
 
