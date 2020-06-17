@@ -7,6 +7,8 @@
 * ## David Cordoba Arboleda 
 * ## Danny Alejandro Marin 
 
+![](http://i.picasion.com/pic90/1afc49490de5522bb65036a0ffd63680.gif)
+
 # Descripcion del problema 
 
 En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares sea fincas, granjas, departamentos o casas, no tienen una información adecuada sobre la alimentación de estos.
