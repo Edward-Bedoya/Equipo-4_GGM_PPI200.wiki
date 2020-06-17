@@ -18,6 +18,7 @@ En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares 
 
 * Luz Berenice Bedoya Suarez 
 * Gladys Albornoz
+* Valentina Correa Higuita 
 
 
 
