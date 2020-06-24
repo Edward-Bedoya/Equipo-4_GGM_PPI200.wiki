@@ -8,7 +8,7 @@
 * ## Danny Alejandro Marin 
 
 # Diagrama de espina de pescado
-https://picasion.com/i/2A4Gk
+![](https://i.picasion.com/pic90/befffeec3504aa503d1ad727fe412c26.gif)
 # Declaración de la situación problema 
 
 En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares sea fincas, granjas, departamentos o casas, no tienen una información adecuada sobre la alimentación de estos.
