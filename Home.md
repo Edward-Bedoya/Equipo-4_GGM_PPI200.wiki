@@ -1,4 +1,4 @@
-# AlegresPatitas to the Equipo-4_GGM_PPI200 wiki!
+# AlegresPatitas
 ###  ![](http://i.picasion.com/pic90/c506c5a614043cd163c974d1cf014914.gif)
 
 # Integrantes
