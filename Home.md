@@ -22,7 +22,7 @@ En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares 
 Se desarrollara un sitio web y aplicación donde los dueños de las mascotas pueden ingresar a nuestro sitio para informarse sobre el tipo de alimento que debe consumir, se puede orientar la clasificación de razas, de alimentos (duros, blandos) y por edades.
 
 #  Validación con los 5 usuarios 
-![]([URL=https://picasion.com/][IMG]https://i.picasion.com/pic90/1fe9f14dc5af44dee40981fc68e47c12.gif[/IMG][/URL][URL=https://picasion.com/]https://picasion.com/[/URL])
+<a href="https://picasion.com/"><img src="https://i.picasion.com/pic90/1fe9f14dc5af44dee40981fc68e47c12.gif" width="300" height="425" border="0" alt="https://picasion.com/" /></a><br /><a href="https://picasion.com/">https://picasion.com/</a>
 
 
 
