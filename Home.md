@@ -1,5 +1,5 @@
 # AlegresPatitas
-###  ![](http://i.picasion.com/pic90/c506c5a614043cd163c974d1cf014914.gif)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/AlegresPatitas%20ligo-1.png)
 
 # Integrantes
 * ## Edward Andres Bedoya Bedoya
