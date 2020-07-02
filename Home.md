@@ -25,7 +25,7 @@ Se desarrollara una aplicación donde los dueños de las mascotas pueden ingresa
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Validaci%C3%B3n%20Usuarios-1.png)
 
 
-![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Halo_Soldiers_5_455544.jpg)
+
 
 
 
