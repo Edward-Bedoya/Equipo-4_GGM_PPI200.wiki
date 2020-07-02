@@ -15,6 +15,7 @@ En Colombia la mayoría de personas que poseen mascotas (Perros) en sus hogares 
 
 # Identificación de los interesados
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Captura.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/pasted%20image%200%20(1).png)
 
 # Visión del producto 
 Se desarrollara una aplicación donde los dueños de las mascotas pueden ingresar a nuestro sitio para informarse sobre el tipo de alimento que debe consumir, se puede orientar la clasificación de razas, de alimentos (duros, blandos) y por edades.
