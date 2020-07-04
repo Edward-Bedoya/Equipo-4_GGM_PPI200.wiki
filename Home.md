@@ -25,7 +25,7 @@ Es un proyecto en el cual los dueños de las mascotas, tendrán información de 
 # Tablero de visión del producto
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/pasted%20image%200.png)
 #  Validación con los 5 usuarios 
-![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Validaci%C3%B3n%20Usuarios-1.png)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/44.PNG)
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Captura55.PNG)
 
 
