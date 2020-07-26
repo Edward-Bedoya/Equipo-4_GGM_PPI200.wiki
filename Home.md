@@ -33,6 +33,9 @@ Es un proyecto en el cual los dueños de las mascotas, tendrán información de 
 
 # Prototipo de alta fidelidad
   https://marvelapp.com/project/5032671
+
+# Historia de usuario y criterios de aceptación 
+
  
 
 
