@@ -1,4 +1,4 @@
-# AlegresPatitas
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Ooux.png)# AlegresPatitas
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/AlegresPatitas%20ligo-1.png)
 
 # Integrantes
