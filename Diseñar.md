@@ -11,6 +11,6 @@
   https://marvelapp.com/project/5032671
 
 # Flujo de tareas
-
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Flujo%20de%20tareas.png)
 
 
