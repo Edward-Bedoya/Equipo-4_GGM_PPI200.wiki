@@ -15,3 +15,8 @@ Las causas son muy diversas hay de distintos tipos, como en lo económico, en lo
 Es un proyecto en el cual los dueños de las mascotas, tendrán información de los productos y las mascotas que tiene como objetivo informarle al cliente sobre el cuidado adecuado de una mascota como “ Proplan ” esto nos permite saber si tu mascota tiene un a buena alimentacion y si tiene algún problema a diferencia de la rutina que tu haces con tu mascota, esta le brinda mayor salud, nuestro producto le explica de manera detallada el cuidado de tu mascota y que pasos debes seguir en caso de cualquier problema que se presente, el usuario tendrá a la mano la solución y podrá solucionarlo 
 # Tablero de visión del producto
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/pasted%20image%200.png)
+
+#  Validación con los 5 usuarios 
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/44.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/788.PNG)
+
