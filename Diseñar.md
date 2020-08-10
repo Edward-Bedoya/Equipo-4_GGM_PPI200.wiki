@@ -11,6 +11,6 @@ https://marvelapp.com/prototype/8j0i3f7/screen/71506677
   https://marvelapp.com/prototype/2458g816/screen/71034720
 
 # Flujo de tareas
-![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Flujo%20de%20tareas.png)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/WhatsApp%20Image%202020-08-10%20at%2012.40.01%20PM.jpeg)
 
 
