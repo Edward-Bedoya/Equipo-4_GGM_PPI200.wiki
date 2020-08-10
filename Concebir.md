@@ -12,6 +12,7 @@ Las causas son muy diversas hay de distintos tipos, como en lo económico, en lo
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/pasted%20image%200%20(1).png)
 
 # Especificación de los interesados
+Los interesados serán os usuarios y clientes que dispongan de una mascota como los centros de adopción y veterinarias y la entidades vinculadas con las mascotas 
 
 
 # Visión del producto 
