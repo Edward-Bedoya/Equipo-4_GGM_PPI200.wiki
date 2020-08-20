@@ -16,6 +16,7 @@ https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/FLUJO
 ## Cuandro de objetos
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Cuadro%20de%20objetos.png)
 https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Cuadro%20de%20objetos.png
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Cuadredeobjetosmd.png)
 
 
 
