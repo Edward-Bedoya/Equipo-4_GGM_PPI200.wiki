@@ -2,9 +2,9 @@
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/AlegresPatitas%20ligo-1.png)
 
 # Integrantes
-* ## Edward Andres Bedoya Bedoya
+* ## David Cordoba Arboleda
 * ## Marlon Giron Mosquera 
-* ## David Cordoba Arboleda 
+* ## Edward Andres Bedoya Bedoya
 * ## Danny Alejandro Marin 
 
 
