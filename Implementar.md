@@ -9,3 +9,4 @@
 
 
 ## Diseño del modelo de entidad relación.
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Modelo%20entidad%20y%20relacion.png)
