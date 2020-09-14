@@ -12,7 +12,8 @@ Las causas son muy diversas hay de distintos tipos, como en lo económico, en lo
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/pasted%20image%200%20(1).png)
 
 # Especificación de los interesados
-Los interesados serán os usuarios y clientes que dispongan de una mascota como los centros de adopción y veterinarias y la entidades vinculadas con las mascotas 
+Los interesados serán os usuarios y clientes que dispongan de una mascota como los centros de adopción y veterinarias y la entidades vinculadas con las mascotas.
+Los usuarios tendrán una forma muy productiva a la hora de hacer sus pedidos y recibir indicaciones y consejos, para ser un buen dueño debes saber que clase de alimentos debe de consumir la mascota y como es su comportamiento frente a ello, de esta manera el dueño será mucho más consciente sobre el cuidado de la mascota, tener una información adecuada.
 
 
 # Visión del producto 
