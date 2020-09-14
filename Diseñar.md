@@ -13,6 +13,9 @@ https://marvelapp.com/prototype/2458g816/screen/71034720
 # Flujo de tareas
 https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/FLUJODETAREAS.png
 
+# Prototipo de alta fidelidad
+https://marvelapp.com/prototype/2458g816/screen/71034720
+
 ## Cuandro de objetos
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Cuadro%20de%20objetos.png)
 https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Cuadro%20de%20objetos.png
