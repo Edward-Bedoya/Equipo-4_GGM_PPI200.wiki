@@ -8,7 +8,7 @@ Las causas son muy diversas hay de distintos tipos, como en lo económico, en lo
 
 
 # Identificación de los interesados
-![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/Captura.PNG)
+
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/pasted%20image%200%20(1).png)
 
 # Especificación de los interesados
