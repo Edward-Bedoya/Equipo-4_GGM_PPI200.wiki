@@ -9,6 +9,17 @@ https://www.youtube.com/watch?v=G1YwbLUHmic&t=3s
 ## Construcción de la BD haciendo uso de MYSQL.
 ![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/bas.PNG)
 ## Construir los servicios principales del Backend que se deben implementar de acuerdo con las reglas de negocio y conectarlo con la base de datos.
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/1.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/2.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/3.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/4.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/5.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/6.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/7.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/8.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/9.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/10.PNG)
+
 ## Planeación de los siguientes tres sprints.
 
 
