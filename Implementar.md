@@ -1,7 +1,7 @@
 ## Implementación en el frontend haciendo uso de ReactJS evidenciando la navegación de acuerdo con los prototipos de alta fidelidad.
 https://www.youtube.com/watch?v=G1YwbLUHmic&t=3s
 ## Diseño del modelo de entidad relación.
-![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/eso.PNG)
+![](https://raw.githubusercontent.com/Edward-Bedoya/Equipo-4_GGM_PPI200/master/final.PNG)
 
 ## Definir los servicios del Backend que se deben implementar de acuerdo con las reglas de negocio (Objeto JSON ).
 
